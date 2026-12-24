@@ -8,6 +8,19 @@
 
 如果这段话已经讲清楚了，编辑可以一字不改。换成“通过优化信息层级提升了可读性”，读者反而看不到作者是怎么发现问题的。
 
+## 1.2 · 带着动图导入掘金
+
+```text
+用 $hugo-writing 把这篇 Markdown 处理成掘金导入稿。
+可以通过掘金空白草稿上传文中图片，保留 GIF 动画，不要发布文章。
+```
+
+工具只处理文中引用的素材。先检查本地文件，再通过 Orca 浏览器将图片逐张传给已登录的掘金编辑器，核对每个链接和 GIF 帧数，最后另存一份 MD。也可以提供已经上传的图片直链。原稿继续使用本地图片。
+
+独占一段的竖屏动图会在掘金正文中居中显示，最大宽度为 300 px，高度按比例调整。例如 550 × 1140 的手机动图显示为约 300 × 622，原始文件保持不变。
+
+[导出、登录和失败处理](skills/hugo-writing/references/juejin.md)
+
 ## 1.1 · 一句话说完了再停
 
 一篇长文定好题目后，先想读者为什么会点开它。写到一半发现一个有意思的小故事，可以让它占一节，原先答应要讲的事还得讲清楚。
@@ -50,9 +63,9 @@
 请使用 $skill-installer 安装 https://github.com/lmmzzh/hugo-writing/tree/main/skills/hugo-writing
 ```
 
-也可以把 [skills/hugo-writing](skills/hugo-writing) 整个目录复制到 `$CODEX_HOME/skills/`，默认位置为 `~/.codex/skills/hugo-writing/`。保留目录里的 `agents` 和 `references`。已有同名目录请先核对内容，避免覆盖个人改动。重启 Codex 后用 `$hugo-writing` 点名调用。
+也可以把 [skills/hugo-writing](skills/hugo-writing) 整个目录复制到 `$CODEX_HOME/skills/`，默认位置为 `~/.codex/skills/hugo-writing/`。保留目录里的 `agents`、`references` 和 `scripts`。已有同名目录请先核对内容，避免覆盖个人改动。重启 Codex 后用 `$hugo-writing` 点名调用。
 
-Skill 本身只包含文字指令、界面配置和写作参考。无需另装命令行工具、注册服务或配置单独的 API Key。写作由当前使用的模型完成。请自行确认材料适合交给当前环境处理。
+普通写作无需额外工具或 API Key。可选的掘金导出脚本使用 Python 3.10 及以上版本，推荐用 uv 运行。通过掘金编辑器上传时还需要 Orca CLI 和已登录的浏览器。请自行确认材料适合交给当前环境处理。
 
 ## 什么时候用
 
